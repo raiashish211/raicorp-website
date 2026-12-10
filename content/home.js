@@ -5,10 +5,10 @@ window.CONTENT = window.CONTENT || {};
 CONTENT.home = {
   hero: {
     title: "Websites and software that *bring you customers.*",
-    lede: "{company} designs and builds websites, apps and business software for growing companies. See a free sample of your website first. Pay only when you like it.",
+    lede: "{company} builds business websites and custom software, and keeps them running after launch. See a free sample of your website first. Pay only when you like it.",
     primaryCta: { label: "Get a free sample", href: "contact.html" },
     secondaryCta: { label: "See our work", href: "work.html" },
-    chips: ["websites", "mobile-apps", "crm-erp", "custom-software", "seo", "hire-talent"], // service ids
+    chips: ["websites", "crm-erp", "maintenance"], // service ids
     /* Hero visual:
        { type: "stack" }  -> website + dashboard + app preview (default)
        { type: "image", src: "assets/img/hero.jpg" }
@@ -20,9 +20,31 @@ CONTENT.home = {
     items: [
       { value: "{exp}+ years", label: "building production software" },
       { value: "Free sample", label: "before you pay anything" },
-      { value: "{services}", label: "services under one roof" },
+      { value: "Fixed quote", label: "in writing, within 48 hours" },
             { value: "India + 5 regions", label: "pricing in your currency" }
     ]
+  },
+
+  /* Home ke 3 pillars (services section, data-only="home"). Baaki services sirf services page pe. */
+  pillars: {
+    heading: "What we do",
+    intro: "Three things, done properly. Everything else we offer is on the services page.",
+    items: [
+      { id: "websites", name: "Business websites", short: "Mobile-first websites with WhatsApp, call and enquiry buttons. See a free sample of yours before you pay." },
+      { id: "crm-erp", name: "Custom software & CRM", short: "Lead tracking, billing, HR, portals and dashboards built around how your business works.", link: "service.html?id=crm-erp" },
+      { id: "maintenance", name: "Maintenance & AMC", short: "Hosting, backups, security and small changes handled, so your site and software keep running." }
+    ],
+    allLabel: "See all services"
+  },
+
+  /* Founder block. photo: "assets/img/ashish.jpg" daaloge to initials ki jagah photo dikhegi. */
+  founder: {
+    kicker: "Meet the engineer",
+    places: "Mohali & Faridabad",
+    text: "4+ years building banking, government and high-traffic ticketing systems. You talk directly to the person who builds your project, with no sales layer in between.",
+    stack: ["ASP.NET Core", "React / Next.js", "SQL Server", "PostgreSQL"],
+    linkedin: "https://linkedin.com/in/theraiashish",
+    photo: ""
   },
 
   journey: {
@@ -40,7 +62,7 @@ CONTENT.home = {
   showcase: {
     heading: "Pick your business. Open a live sample.",
     intro: "Working sample websites built for real kinds of businesses. Open one live on your phone.",
-    picks: ["clinic-kit", "inkline-prints", "smilecraft-dental", "vector-classes", "aravali-homes", "blueroute-visa", "leaddesk-crm", "coolfix-field"] // portfolio ids
+    picks: ["aranya-residency", "kesar-valley-school", "skybridge-ielts", "clinic-kit", "inkline-prints", "smilecraft-dental", "vector-classes", "aravali-homes"] // portfolio ids (sirf live samples)
   },
 
   process: {

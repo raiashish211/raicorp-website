@@ -5,8 +5,8 @@
 window.CONTENT = window.CONTENT || {};
 CONTENT.site = {
   company: "RaiCorp",
-  tagline: "Software, apps and growth for ambitious businesses",
-  description: "{company} builds websites, mobile apps, CRMs, ERPs and custom software — and handles SEO, marketing and hiring so your business grows after launch.",
+  tagline: "Websites and software that bring you customers",
+  description: "{company} builds business websites, custom software and CRMs, and maintains them after launch.",
   foundedYear: 2026,                 // RaiCorp kab bani (Udyam). {founded}
   experienceSince: 2022,             // Ashish ka professional experience kab se. {exp} = 2026 me 4
   recruitmentUrl: "recruitment/index.html",   // recruitment ka apna project: /recruitment folder

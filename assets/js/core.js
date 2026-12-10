@@ -327,7 +327,7 @@
       '<div class="work-card-body"><p class="work-card-cat">' + E(RC.typeLabel(s)) + " for " + E(c ? c.name.toLowerCase() : "") + "</p>" +
       '<h3><a href="' + href + '">' + E(s.title) + "</a></h3><p>" + E(s.summary) + "</p>" +
       '<div class="work-card-meta"><span class="badge badge-' + E(s.status) + (s.live ? " badge-live" : "") + '">' + RC.statusLabel(s) + "</span><span>" + E(s.location || "") + "</span>" +
-        (s.live ? '<a class="work-live" href="' + E(s.live) + '" target="_blank" rel="noopener">Open live ↗</a>' : "") + "</div></div></article>";
+        (s.live ? '<a class="work-live" href="' + E(s.live) + '" target="_blank" rel="noopener">Open live ↗</a>' : (s.type === "software" || s.type === "app" ? '<a class="work-live" ' + RC.waAttrs("Hi " + C.site.company + ", I'd like a live walkthrough of " + s.title + ".") + ">Request live walkthrough</a>" : "")) + "</div></div></article>";
   };
 
   /* ---------- section system ---------- */

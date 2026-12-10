@@ -9,9 +9,9 @@
   if (!el) return;
 
   var LOG_LINES = [
-    { type: 'cmd',   text: '$ deploy --project QTICKETS' },
-    { type: 'ok',    text: '✓ 54 REST APIs shipped — Etihad Arena integration' },
-    { type: 'ok',    text: '✓ Payment gateways connected: PayFort, Tamara' },
+    { type: 'cmd',   text: '$ deploy --project ticketing-platform' },
+    { type: 'ok',    text: '✓ High-traffic booking APIs shipped' },
+    { type: 'ok',    text: '✓ Payment gateways integrated' },
     { type: 'plain', text: '' },
     { type: 'cmd',   text: '$ optimize --target api-response-time' },
     { type: 'ok',    text: '✓ 30.2s → 2.4s average response time' },
@@ -22,8 +22,8 @@
     { type: 'cmd',   text: '$ ship --states 7 --banks 5' },
     { type: 'ok',    text: '✓ Yes Bank, Kotak Bank + govt platforms live' },
     { type: 'plain', text: '' },
-    { type: 'cmd',   text: '$ deploy --region Nepal' },
-    { type: 'ok',    text: '… market module in progress' }
+    { type: 'cmd',   text: '$ deploy --project raicorp' },
+    { type: 'ok',    text: '✓ Websites and business software for SMEs' }
   ];
 
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kesar Valley Public School</title>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://raicorp.in/samples/school/">
+<meta property="og:title" content="School website sample by RaiCorp">
+<meta property="og:description" content="Admissions, classes, fee structure, facilities, notices and an admission enquiry on WhatsApp. A working sample for schools and play schools.">
+<meta property="og:image" content="https://raicorp.in/assets/img/work/kesar-valley-school/1-home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm and trustworthy, written for parents deciding on admission
+   IDEA: the school diary and notice board — pinned notices, a report-card style fee table
+   PICTURE: illustrated school building in morning sun, tricolour, trees and the yellow bus
+   COLOUR and TYPE: school-blazer maroon field, white, sunflower accent, pale sky; Baloo 2 + Nunito Sans
+   LAYOUT: notice ticker, maroon hero, classes, admissions, fees, facilities, notices, enquiry form, FAQ */
+:root{color-scheme:light dark;--bg:light-dark(#fffdf9,#130b0e);--ink:light-dark(#24171b,#f6eef0);--mut:light-dark(#6a585d,#c0aeb3);--card:light-dark(#ffffff,#1e1317);--line:light-dark(#ecdfd9,#3b2a30);--mar:#7d1d35;--mar2:light-dark(#9a2a46,#a83452);--sun:#f5c244;--soft:light-dark(#eef6fb,#151c22);--sky:#bfe3f5}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.2vw,44px)}h3{font-size:21px;line-height:1.2}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--mut);max-width:62ch;margin:10px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:12px;font:inherit;font-weight:800;text-decoration:none;border:0;cursor:pointer}
+.btn.p{background:var(--sun);color:#2b1a00}.btn.o{color:inherit;box-shadow:inset 0 0 0 2px currentColor;background:transparent}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.note{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.strip{background:#1a1a1a;color:#f5f5f5;font-size:13.5px;padding:8px max(5vw,16px);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center}
+.strip a{color:#ffd76a;font-weight:700}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:0 auto;padding:10px max(5vw,16px);display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px;line-height:1.1;text-decoration:none;color:inherit;margin-right:auto}
+.nav nav{display:flex;gap:16px;font-weight:800;font-size:15px}.nav nav a{color:inherit;text-decoration:none}
+.nav .btn{min-height:42px;padding:0 14px;background:var(--mar);color:#fff;white-space:nowrap}
+.sh{display:none}@media(max-width:520px){.lg{display:none}.sh{display:inline}}
+.tick{background:var(--sun);color:#2b1a00;overflow:hidden;white-space:nowrap;font-weight:800;font-size:14.5px}
+.tick div{display:inline-block;padding:9px 0;animation:tk 28s linear infinite}
+.tick span{margin:0 28px}.tick i{font-style:normal;background:var(--mar);color:#fff;border-radius:6px;padding:1px 7px;margin-right:8px;font-size:12px}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:900px){.nav nav{display:none}}
+</style>
+<div class="strip"><span id="stripText">Sample website by <b>RaiCorp</b>: illustrative fees and details. Aapke school ki aisi website, 3 to 10 din mein.</span><a href="https://wa.me/917015173249?text=Hi%20RaiCorp%2C%20I%20saw%20the%20school%20website%20sample">WhatsApp +91 70151 73249</a></div>
+<header><div class="nav">
+<a class="logo" href="#top" data-go="top"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 2l15 6v10c0 9-7 15-15 18C11 33 4 27 4 18V8z" fill="#7d1d35"/><path d="M11 16h16v9H11z" fill="#f5c244"/><path d="M19 10l9 5H10z" fill="#fff"/></svg><span data-k="name">Kesar Valley Public School</span></a>
+<nav><a href="#classes" data-go="classes">Classes</a><a href="#admissions" data-go="admissions">Admissions</a><a href="#fees" data-go="fees">Fees</a><a href="#facilities" data-go="facilities">Facilities</a><a href="#notices" data-go="notices">Notices</a></nav>
+<a class="btn" href="#enquiry" data-go="enquiry"><span class="lg">Admission enquiry</span><span class="sh">Enquire</span></a>
+</div></header>
+<div class="tick" aria-label="Notices"><div><span><i>NEW</i>Admissions open for session 2027–28, Nursery to Class VIII</span><span><i>NEW</i>Registration forms available at the school office, 8:30 am to 2 pm</span><span><i>EVENT</i>Annual Sports Day on 20 December</span><span><i>NEW</i>Admissions open for session 2027–28, Nursery to Class VIII</span><span><i>NEW</i>Registration forms available at the school office, 8:30 am to 2 pm</span><span><i>EVENT</i>Annual Sports Day on 20 December</span></div></div>
+
+<style>
+.hero{background:var(--mar);color:#fff4f6;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kicker{font-weight:800;color:var(--sun);font-size:15px}
+.hero h1{font-size:clamp(40px,6.2vw,70px);margin:8px 0 14px}
+.hero p.sub{font-size:18px;color:#f1d9df;max-width:46ch;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:28px}
+.facts div{background:rgba(255,255,255,.1);border-radius:14px;padding:12px}
+.facts b{display:block;font-family:"Baloo 2",sans-serif;font-size:22px;line-height:1.1;color:#fff}.facts span{font-size:13px;color:#f1d9df}
+.scene{width:100%;height:auto;display:block;border-radius:24px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .pic{order:-1}}
+@media(max-width:520px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="hero band" id="top"><div class="wrap">
+<div>
+<div class="kicker">English medium · Nursery to Class VIII · <span data-k="city">Kharar</span></div>
+<h1 data-k="name">Kesar Valley Public School</h1>
+<p class="sub">A safe, caring campus where children learn by doing: small sections, smart classrooms, daily sports and teachers who know every child by name.</p>
+<div class="cta"><a class="btn p" href="#enquiry" data-go="enquiry">Admission enquiry</a><a class="btn o" data-tel href="tel:+917015173249">Call school office</a></div>
+<div class="facts"><div><b>Nur–VIII</b><span>Classes</span></div><div><b>30</b><span>Max per section</span></div><div><b>8:00–1:30</b><span>School timings</span></div><div><b>6 routes</b><span>GPS buses</span></div></div>
+<p class="note" style="color:#e9c3cc;margin-top:10px">Sample figures.</p>
+</div>
+<div class="pic"><svg class="scene" viewBox="0 0 600 440" role="img" aria-label="Illustration of the school building in morning sun">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0f0"/><stop offset="1" stop-color="#e4f5fd"/></linearGradient>
+<linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7ea"/><stop offset="1" stop-color="#f1e1c8"/></linearGradient></defs>
+<rect width="600" height="440" fill="url(#sk)"/>
+<circle cx="510" cy="74" r="38" fill="#ffd55c"/><circle cx="510" cy="74" r="56" fill="#ffd55c" opacity=".25"/>
+<g fill="#fff" opacity=".9"><ellipse cx="120" cy="70" rx="46" ry="16"/><ellipse cx="150" cy="60" rx="30" ry="16"/><ellipse cx="330" cy="46" rx="38" ry="12"/></g>
+<rect x="0" y="330" width="600" height="110" fill="#7cc36a"/><rect x="0" y="330" width="600" height="10" fill="#6ab158"/>
+<rect x="110" y="170" width="380" height="170" fill="url(#wl)"/>
+<rect x="110" y="160" width="380" height="14" fill="#7d1d35"/>
+<path d="M240 160 L300 96 L360 160Z" fill="#7d1d35"/><rect x="232" y="158" width="136" height="12" fill="#5f1428"/>
+<circle cx="300" cy="134" r="16" fill="#fff"/><path d="M300 134 V124 M300 134 L307 138" stroke="#7d1d35" stroke-width="2.4" stroke-linecap="round"/>
+<g fill="#7ec6ea" stroke="#7d1d35" stroke-width="3"><rect x="134" y="192" width="40" height="40" rx="3"/><rect x="190" y="192" width="40" height="40" rx="3"/><rect x="370" y="192" width="40" height="40" rx="3"/><rect x="426" y="192" width="40" height="40" rx="3"/><rect x="134" y="256" width="40" height="40" rx="3"/><rect x="190" y="256" width="40" height="40" rx="3"/><rect x="370" y="256" width="40" height="40" rx="3"/><rect x="426" y="256" width="40" height="40" rx="3"/></g>
+<path d="M262 258 a38 38 0 0 1 76 0 V340 H262Z" fill="#7d1d35"/><rect x="298" y="250" width="4" height="90" fill="#f5c244"/>
+<rect x="244" y="182" width="112" height="24" rx="5" fill="#f5c244"/><text id="sign" x="300" y="199" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="14" fill="#5f1428" textLength="96" lengthAdjust="spacingAndGlyphs">KESAR VALLEY</text>
+<rect x="520" y="150" width="4" height="190" fill="#8a8a8a"/><rect x="524" y="152" width="48" height="11" fill="#ff9933"/><rect x="524" y="163" width="48" height="11" fill="#fff"/><rect x="524" y="174" width="48" height="11" fill="#138808"/><circle cx="548" cy="168.5" r="4" fill="none" stroke="#000080" stroke-width="1.4"/>
+<g><rect x="56" y="260" width="12" height="80" fill="#8a5a2b"/><circle cx="62" cy="236" r="40" fill="#3f9a4e"/><circle cx="44" cy="222" r="22" fill="#57b765"/></g>
+<g transform="translate(330 352)"><rect width="170" height="56" rx="10" fill="#f5c244"/><rect x="122" y="-14" width="48" height="40" rx="8" fill="#f5c244"/><rect x="130" y="-6" width="30" height="20" rx="3" fill="#bfe3f5"/><g fill="#bfe3f5"><rect x="12" y="10" width="24" height="18" rx="3"/><rect x="44" y="10" width="24" height="18" rx="3"/><rect x="76" y="10" width="24" height="18" rx="3"/></g><rect y="34" width="170" height="6" fill="#7d1d35"/><circle cx="34" cy="58" r="12" fill="#2b2b2b"/><circle cx="140" cy="58" r="12" fill="#2b2b2b"/><text x="56" y="52" font-family="Baloo 2, sans-serif" font-weight="800" font-size="11" fill="#5f1428">SCHOOL BUS</text></g>
+<path d="M0 420 Q150 400 300 420 T600 414 V440 H0Z" fill="#5fa84d"/>
+</svg></div>
+</div></section>
+
+<style>
+.cls{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:26px}
+.cls article{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:10px;align-content:start;border-top:8px solid var(--c)}
+.cls .age{font-weight:800;color:var(--mar2)}
+.cls ul{margin:0;padding-left:18px;color:var(--mut)}
+.msg{margin-top:34px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start;background:var(--soft);border-radius:22px;padding:24px}
+.msg .av{width:72px;height:72px;border-radius:50%;background:var(--mar);color:#fff;display:grid;place-items:center;font-family:"Baloo 2",sans-serif;font-size:28px;font-weight:800}
+.msg p{margin:6px 0 0;max-width:70ch}
+@media(max-width:520px){.msg{grid-template-columns:1fr}}
+</style>
+<section class="band" id="classes"><div class="wrap">
+<h2>Classes we offer</h2>
+<p class="lead">Activity-based learning in the early years, then a strong base in English, Maths, Science and computers, with sports, art and music every week.</p>
+<div class="cls" id="clsList"></div>
+<div class="msg"><div class="av">P</div><div><h3>From the Principal's desk</h3><p>Every child learns at a different pace. Our teachers keep sections small so they can notice, encourage and guide each child. Parents are always welcome to meet us, and we share progress every term through report cards and parent–teacher meetings.</p><p class="note">Sample message; your principal's own words and photo go here.</p></div></div>
+</div></section>
+
+<style>
+#admissions{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px;counter-reset:s}
+.steps div{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line)}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--mar);color:#fff;font-weight:800;font-family:"Baloo 2",sans-serif;font-size:20px;margin-bottom:10px}
+.steps p{margin:6px 0 0;color:var(--mut);font-size:15px}
+.docs{margin-top:24px;background:var(--card);border-radius:18px;padding:20px;border:1px dashed var(--mar2)}
+.docs ul{margin:8px 0 0;padding-left:20px;columns:2;column-gap:28px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.docs ul{columns:1}}
+</style>
+<section class="band" id="admissions"><div class="wrap">
+<h2>Admission in four simple steps</h2>
+<div class="steps">
+<div><h3>Enquiry</h3><p>Fill the enquiry form below or call the office. We reply the same day.</p></div>
+<div><h3>Campus visit</h3><p>Visit with your child, see classrooms and meet the coordinator.</p></div>
+<div><h3>Interaction</h3><p>A friendly chat for Nursery to UKG; a simple test from Class II onward.</p></div>
+<div><h3>Documents and fee</h3><p>Submit documents and the admission fee to confirm the seat.</p></div>
+</div>
+<div class="docs"><b>Documents to bring</b><ul><li>Birth certificate of the child</li><li>Aadhaar card of child and parents</li><li>4 passport-size photos of the child</li><li>Address proof</li><li>Previous report card (Class II onward)</li><li>Transfer certificate (Class II onward)</li></ul></div>
+</div></section>
+
+<style>
+.ft{width:100%;border-collapse:collapse;margin-top:24px;background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.ft th,.ft td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+.ft th{background:var(--mar);color:#fff;font-family:"Baloo 2",sans-serif;font-size:17px}
+.ft td.n,.ft th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ft tr:last-child td{border-bottom:0}
+@media(max-width:600px){.ft{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:10.5em;text-align:start!important}.stack td::before{content:attr(data-l);float:inline-start;width:10em;margin-inline-start:-10em;color:var(--mut);font-size:13px}.stack td:first-child{font-weight:800}}
+</style>
+<section class="band" id="fees"><div class="wrap">
+<h2>Fee structure 2027–28</h2>
+<p class="lead">Fees are payable quarterly by UPI, card or cheque. Sibling concession of 10% on tuition fee.</p>
+<table class="ft stack"><thead><tr><th>Class</th><th class="n">Admission fee (once)</th><th class="n">Tuition per month</th><th class="n">Annual charges</th></tr></thead><tbody id="feeRows"></tbody></table>
+<p class="note" style="margin-top:12px">Sample fees for illustration; your actual fee structure goes here.</p>
+</div></section>
+
+<style>
+#facilities{background:var(--soft)}
+.fac{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:26px}
+.fac div{background:var(--card);border-radius:16px;padding:16px;display:grid;gap:8px;border:1px solid var(--line)}
+.fac b{font-size:16px}.fac span{font-size:14px;color:var(--mut)}
+.fac svg{width:30px;height:30px;stroke:var(--mar2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<section class="band" id="facilities"><div class="wrap">
+<h2>Facilities</h2>
+<div class="fac" id="facList"></div>
+</div></section>
+
+<style>
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px;background:#b98b5a;padding:22px;border-radius:22px;box-shadow:inset 0 0 0 10px #8d6236}
+.pin{background:#fffbe9;color:#24171b;border-radius:6px;padding:18px 16px 16px;position:relative;box-shadow:0 8px 14px -8px rgba(0,0,0,.5);display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.pin:nth-child(even){background:#eaf6ff;transform:rotate(.6deg)}.pin:nth-child(odd){transform:rotate(-.5deg)}
+.pin::before{content:"";position:absolute;top:-7px;left:50%;width:14px;height:14px;border-radius:50%;background:#d7263d;box-shadow:0 2px 0 #8b1424}
+.pin .d{background:var(--mar);color:#fff;border-radius:10px;padding:6px 10px;text-align:center;font-family:"Baloo 2",sans-serif;line-height:1}
+.pin .d b{display:block;font-size:24px}.pin .d span{font-size:12px}
+.pin p{margin:4px 0 0;font-size:14.5px;color:#5c4a4f}
+</style>
+<section class="band" id="notices"><div class="wrap">
+<h2>Notices and events</h2>
+<div class="board" id="board"></div>
+<p class="note" style="margin-top:12px">Sample notices; the school office updates these from a simple sheet.</p>
+</div></section>
+
+<style>
+#enquiry{background:var(--mar);color:#fff4f6}
+.enq{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.enq form{background:var(--card);color:var(--ink);border-radius:22px;padding:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.enq label{display:grid;gap:4px;font-size:13px;font-weight:800;color:var(--mut)}
+.enq input,.enq select,.enq textarea{font:inherit;font-size:16px;min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--bg);color:var(--ink);width:100%}
+.enq .full{grid-column:1/-1}
+.enq .btn{grid-column:1/-1;background:#1f9d55;color:#fff}
+.enq ul{padding-left:20px;color:#f1d9df}
+@media(max-width:860px){.enq{grid-template-columns:1fr}}
+@media(max-width:420px){.enq form{grid-template-columns:1fr}}
+</style>
+<section class="band" id="enquiry"><div class="wrap enq">
+<div><h2 style="color:#fff">Admission enquiry</h2><p style="color:#f1d9df;max-width:46ch">Share a few details and the admission desk will call you back to fix a campus visit.</p><ul><li>Seats are limited per section</li><li>Campus visits Monday to Saturday, 9 am to 1 pm</li><li>Transport available on 6 routes</li></ul></div>
+<form id="enqForm" onsubmit="return false">
+<label>Child's name<input id="cn" autocomplete="off"></label>
+<label>Class for admission<select id="cc"></select></label>
+<label>Parent's name<input id="pn" autocomplete="name"></label>
+<label>Parent's phone<input id="pp" inputmode="tel" autocomplete="tel"></label>
+<label>Preferred visit date<input type="date" id="vd"></label>
+<label>Need school transport?<select id="tr"><option>Yes</option><option selected>No</option><option>Not sure</option></select></label>
+<label class="full">Message (optional)<textarea id="ms" rows="2"></textarea></label>
+<a class="btn" id="enqBtn" href="#">Send enquiry on WhatsApp</a>
+</form>
+</div></section>
+
+<style>
+.faq{max-width:780px;margin-top:22px;display:grid;gap:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:800;padding:16px 0;min-height:44px}
+.faq p{margin:0 0 16px;color:var(--mut)}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:34px}
+.ct div{background:var(--soft);border-radius:18px;padding:18px;display:grid;gap:6px}
+.ct span{color:var(--mut);font-size:14px}.ct b{font-size:18px}.ct a{color:var(--mar2);font-weight:800}
+footer{background:#3d0d1a;color:#e5c4cc;padding:22px max(5vw,16px);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer a{color:var(--sun)}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1f9d55;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)}
+</style>
+<section class="band" id="faq"><div class="wrap">
+<h2>Questions parents ask</h2>
+<div class="faq" id="faqList"></div>
+<div class="ct">
+<div><span>School office</span><b data-k="phone">+91 70151 73249</b><a data-tel href="tel:+917015173249">Call now</a></div>
+<div><span>WhatsApp</span><b data-k="phone">+91 70151 73249</b><a data-wa href="https://wa.me/917015173249">Chat with the office</a></div>
+<div><span>Campus</span><b data-k="city">Kharar</b><a id="mapsBtn" href="https://www.google.com/maps/search/?api=1&query=Kharar">Open in Google Maps</a></div>
+</div>
+</div></section>
+<footer><span>© <span id="yr"></span> <span data-k="name">Kesar Valley Public School</span></span><span>Website by <a href="https://raicorp.in">RaiCorp</a> · sample</span></footer>
+<a class="fab" data-wa href="https://wa.me/917015173249" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+{
+const D = {name:'Kesar Valley Public School', city:'Kharar', wa:'917015173249', phone:'+91 70151 73249', custom:false};
+const ids = ['top','classes','admissions','fees','facilities','notices','enquiry','faq'];
+const clean = s => s.replace(/[-_+]+/g,' ').replace(/\s+/g,' ').trim().slice(0,56);
+const h = decodeURIComponent(location.hash.slice(1));
+if (h && !ids.includes(h)) { const [n,c] = h.split('--'); if (n) { D.name = clean(n); D.custom = true; } if (c) D.city = clean(c); }
+const q = new URLSearchParams(location.search);
+if (q.get('n')) { D.name = clean(q.get('n')); D.custom = true; }
+if (q.get('c')) D.city = clean(q.get('c'));
+const p = (q.get('p')||'').replace(/\D/g,'');
+if (p.length >= 10) { D.wa = p.length === 10 ? '91'+p : p; D.phone = '+' + D.wa.slice(0,2) + ' ' + D.wa.slice(2,7) + ' ' + D.wa.slice(7); }
+document.querySelectorAll('[data-k]').forEach(el => { el.textContent = D[el.dataset.k]; });
+document.querySelectorAll('[data-tel]').forEach(a => a.href = 'tel:+' + D.wa);
+document.querySelectorAll('[data-wa]').forEach(a => a.href = 'https://wa.me/' + D.wa + '?text=' + encodeURIComponent('Hello ' + D.name + ', I have a question about admission.'));
+document.getElementById('sign').textContent = D.name.replace(/\b(public|school|senior|secondary|convent|the)\b/gi,'').trim().toUpperCase().slice(0,18) || 'SCHOOL';
+document.getElementById('mapsBtn').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(D.name + ' ' + D.city);
+document.title = D.name;
+document.getElementById('yr').textContent = new Date().getFullYear();
+if (D.custom) { const s = document.getElementById('stripText'); s.textContent = 'Sample website made for ' + D.name + ' by '; const b = document.createElement('b'); b.textContent = 'RaiCorp'; s.append(b, '. Demo buttons reach RaiCorp; your number goes here.'); }
+
+const CLS = [
+ {t:'Pre-primary', a:'Playgroup, Nursery, LKG, UKG · ages 2½ to 6', c:'#f5c244', l:['Play-way and activity corners','Phonics, rhymes and number fun','Lady attendant in every class']},
+ {t:'Primary', a:'Classes I to V · ages 6 to 11', c:'#7ec6ea', l:['English, Hindi, Punjabi, Maths, EVS','Computer lab from Class I','Reading hour in the library']},
+ {t:'Middle', a:'Classes VI to VIII · ages 11 to 14', c:'#9a2a46', l:['Science and computer labs','Olympiad and quiz preparation','Sports coaching and house activities']}
+];
+document.getElementById('clsList').innerHTML = CLS.map(c => `<article style="--c:${c.c}"><h3>${c.t}</h3><span class="age">${c.a}</span><ul>${c.l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+const money = n => '₹' + n.toLocaleString('en-IN');
+const FEES = [['Playgroup / Nursery',5000,1800,4500],['LKG / UKG',5000,2000,4500],['Class I – II',7000,2300,5500],['Class III – V',7000,2600,5500],['Class VI – VIII',8000,3000,6500]];
+document.getElementById('feeRows').innerHTML = FEES.map(f => `<tr><td>${f[0]}</td><td class="n">${money(f[1])}</td><td class="n">${money(f[2])}</td><td class="n">${money(f[3])}</td></tr>`).join('');
+const heads = [...document.querySelectorAll('.ft thead th')].map(th => th.textContent);
+document.querySelectorAll('.ft tbody tr').forEach(tr => [...tr.cells].forEach((td,i) => td.dataset.l = heads[i]));
+document.getElementById('cc').innerHTML = ['Playgroup','Nursery','LKG','UKG','Class I','Class II','Class III','Class IV','Class V','Class VI','Class VII','Class VIII'].map(x => `<option>${x}</option>`).join('');
+
+const FAC = [['Smart classrooms','Interactive panels in every room','<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>'],['Library','Story books to reference shelves','<path d="M4 4h6v16H4zM10 4h4v16h-4zM15 5l4-1 2 15-4 1z"/>'],['Science and computer labs','Hands-on practicals from Class VI','<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/>'],['Playground and sports','Cricket, football, athletics, yoga','<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18M3 12h18"/>'],['CCTV and safe campus','Guards, CCTV and lady attendants','<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>'],['GPS school transport','6 routes with live tracking','<rect x="3" y="5" width="18" height="11" rx="2"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/><path d="M3 11h18"/>'],['RO drinking water','On every floor','<path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/>'],['Medical room','First aid and a visiting doctor','<path d="M12 6v12M6 12h12"/><rect x="3" y="3" width="18" height="18" rx="4"/>']];
+document.getElementById('facList').innerHTML = FAC.map(([t,d,s]) => `<div><svg viewBox="0 0 24 24" aria-hidden="true">${s}</svg><b>${t}</b><span>${d}</span></div>`).join('');
+
+const NOT = [['20','Dec','Annual Sports Day','Parents are invited from 9 am. Students report in house T-shirts.'],['10','Jan','Registration for 2027–28','Forms for Nursery to Class VIII at the office and online enquiry.'],['26','Jan','Republic Day assembly','Cultural programme by Classes III to VIII.'],['14','Feb','Parent–teacher meeting','Term 2 progress, 9 am to 12 noon.'],['2','Mar','Admission interaction','For Class II to VIII applicants, 9:30 am.'],['1','Apr','New session begins','Books and uniform counter open from 25 March.']];
+document.getElementById('board').innerHTML = NOT.map(n => `<div class="pin"><div class="d"><b>${n[0]}</b><span>${n[1]}</span></div><div><b>${n[2]}</b><p>${n[3]}</p></div></div>`).join('');
+
+const FAQ = [['What is the age for Nursery admission?','The child should be 3 years old by 31 March of the admission year. Playgroup from 2½ years.'],['Do you provide transport?','Yes, GPS-tracked buses on 6 routes covering nearby sectors and villages. Fee depends on distance.'],['What are the school timings?','8:00 am to 1:30 pm for Classes I to VIII; pre-primary leaves at 12:00 noon. Saturday is a half day.'],['Where do we get books and uniform?','From the school counter at the start of the session; the list is shared on WhatsApp.'],['Is there a sibling concession?','Yes, 10% on the tuition fee for the second child.']];
+document.getElementById('faqList').innerHTML = FAQ.map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const pad = n => String(n).padStart(2,'0');
+const ymd = d => d.getFullYear() + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate());
+const vd = document.getElementById('vd'); const t = new Date(); vd.min = ymd(t);
+const val = id => document.getElementById(id).value.trim();
+const upd = () => {
+  const lines = [`Hello ${D.name}, admission enquiry:`, `Child: ${val('cn') || '-'}`, `Class: ${val('cc')}`, `Parent: ${val('pn') || '-'}`, `Phone: ${val('pp') || '-'}`];
+  if (val('vd')) { const [y,m,d] = val('vd').split('-').map(Number); lines.push('Visit: ' + new Date(y,m-1,d).toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'})); }
+  lines.push('Transport: ' + val('tr'));
+  if (val('ms')) lines.push('Note: ' + val('ms'));
+  document.getElementById('enqBtn').href = 'https://wa.me/' + D.wa + '?text=' + encodeURIComponent(lines.join('\n'));
+};
+document.getElementById('enqForm').addEventListener('input', upd); upd();
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); document.getElementById(a.dataset.go).scrollIntoView({behavior:'smooth'}); }));
+}
+</script>
+</body>
+</html>

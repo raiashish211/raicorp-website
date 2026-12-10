@@ -106,6 +106,15 @@
 }
 
 /* ---------- SERVICES ---------- */
+.svc-pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.svc-pillar { display: grid; gap: 10px; align-content: start; padding: 26px; border: 1px solid var(--c-line); border-top: 4px solid var(--c-accent); border-radius: var(--r-md); background: var(--c-surface); text-decoration: none; color: inherit; }
+.svc-pillar .svc-ico { width: 44px; height: 44px; }
+.svc-pillar .svc-name { font: 750 1.35rem var(--f-display); }
+.svc-pillar .svc-short { color: var(--c-ink-soft); }
+.svc-pillar .svc-price { font-weight: 700; }
+.svc-pillar:hover .svc-name { text-decoration: underline; text-decoration-color: var(--c-accent); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.svc-more { margin-top: 18px; font-weight: 700; }
+@media (max-width: 860px) { .svc-pillars { grid-template-columns: 1fr; } }
 .svc-group { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 40px; padding: 36px 0; border-top: 2px solid var(--c-ink); }
 .svc-group-head h3 { font-size: 1.6rem; }
 .svc-group-head p { color: var(--c-ink-soft); }
@@ -384,3 +393,15 @@
   .live-pill i { animation: rc-pulse 2s infinite; }
   .rv.in { animation: rc-rise .75s var(--ease) both; animation-delay: var(--d, 0s); }
 }
+
+/* ---------- FOUNDER ---------- */
+.fd-card { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 28px; align-items: start; padding: 28px; border: 1px solid var(--c-line); border-radius: var(--r-md); background: var(--c-surface); }
+.fd-photo { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; }
+.fd-initials { display: grid; place-items: center; background: var(--c-ink); color: var(--c-accent); font: 750 2.2rem var(--f-display); }
+.fd-kicker { margin: 0; font-weight: 700; color: var(--c-support); }
+.fd-card h2 { margin: 4px 0 2px; }
+.fd-role { margin: 0 0 10px; color: var(--c-ink-soft); font-weight: 600; }
+.fd-text { max-width: 64ch; }
+.fd-stack { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 12px 0 18px; }
+.fd-stack li { padding: 5px 12px; border-radius: var(--r-pill); background: var(--c-page); border: 1px solid var(--c-line); font-weight: 600; font-size: .9rem; }
+@media (max-width: 600px) { .fd-card { grid-template-columns: 1fr; padding: 22px; } .fd-photo { width: 84px; height: 84px; } }

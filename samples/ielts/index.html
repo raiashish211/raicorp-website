@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkyBridge IELTS Academy</title>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://raicorp.in/samples/ielts/">
+<meta property="og:title" content="IELTS & coaching institute website sample by RaiCorp">
+<meta property="og:description" content="Courses with fees, batch timings, free demo class and mock test booking on WhatsApp, and an IELTS band calculator. A working sample for institutes.">
+<meta property="og:image" content="https://raicorp.in/assets/img/work/skybridge-ielts/1-home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: direct and encouraging, for students and parents planning study abroad
+   IDEA: the boarding pass — every course is a ticket with duration, batch and fee fields
+   PICTURE: globe with a dashed flight path, plane and a boarding pass in front
+   COLOUR and TYPE: cobalt field, white and pale sky, coral accent; Outfit + Source Sans 3
+   LAYOUT: cobalt hero, course passes, batch table, demo booking, band calculator, why us, FAQ */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0f1f);--ink:light-dark(#101828,#eef2fb);--mut:light-dark(#566175,#aab5cc);--card:light-dark(#ffffff,#121a30);--line:light-dark(#e2e8f4,#26304a);--co:#1d4ed8;--co2:light-dark(#1e40af,#2b56d6);--soft:light-dark(#eef3ff,#10182c);--cr:#ff6a3d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px)}h3{font-size:21px;line-height:1.2}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--mut);max-width:62ch;margin:10px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:12px;font:inherit;font-weight:700;text-decoration:none;border:0;cursor:pointer}
+.btn.p{background:var(--cr);color:#fff}.btn.o{color:inherit;box-shadow:inset 0 0 0 2px currentColor;background:transparent}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--cr);outline-offset:2px}
+.note{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.strip{background:#1a1a1a;color:#f5f5f5;font-size:13.5px;padding:8px max(5vw,16px);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;text-align:center}
+.strip a{color:#ffb59c;font-weight:700}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:0 auto;padding:10px max(5vw,16px);display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Outfit,sans-serif;font-weight:800;font-size:20px;line-height:1.1;text-decoration:none;color:inherit;margin-right:auto}
+.nav nav{display:flex;gap:18px;font-weight:700;font-size:15.5px}.nav nav a{color:inherit;text-decoration:none}
+.nav .btn{min-height:42px;padding:0 14px;white-space:nowrap}
+.sh{display:none}@media(max-width:520px){.lg{display:none}.sh{display:inline}}
+@media(max-width:900px){.nav nav{display:none}}
+</style>
+<div class="strip"><span id="stripText">Sample website by <b>RaiCorp</b>: illustrative fees and batches. Aapke institute ki aisi website, 3 to 10 din mein.</span><a href="https://wa.me/917015173249?text=Hi%20RaiCorp%2C%20I%20saw%20the%20institute%20website%20sample">WhatsApp +91 70151 73249</a></div>
+<header><div class="nav">
+<a class="logo" href="#top" data-go="top"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#1d4ed8"/><path d="M7 21l22-8-6 13-4-5z" fill="#fff"/><path d="M19 21l4 5" stroke="#ff6a3d" stroke-width="2"/></svg><span data-k="name">SkyBridge IELTS Academy</span></a>
+<nav><a href="#courses" data-go="courses">Courses</a><a href="#batches" data-go="batches">Batches</a><a href="#calc" data-go="calc">Band calculator</a><a href="#why" data-go="why">Why us</a><a href="#contact" data-go="contact">Contact</a></nav>
+<a class="btn p" href="#demo" data-go="demo"><span class="lg">Book free demo</span><span class="sh">Free demo</span></a>
+</div></header>
+
+<style>
+.hero{background:var(--co);color:#f3f6ff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kicker{font-weight:700;color:#ffd0c0;font-size:15.5px}
+.hero h1{font-size:clamp(40px,6.2vw,70px);margin:8px 0 14px}
+.hero p.sub{font-size:19px;color:#d4defc;max-width:46ch;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chips span{background:rgba(255,255,255,.12);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14.5px}
+.scene{width:100%;height:auto;display:block}
+.scene .fly{animation:fly 6s ease-in-out infinite alternate}
+@keyframes fly{from{transform:translate(0,0)}to{transform:translate(10px,-8px)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .pic{order:-1;max-width:520px}}
+</style>
+<section class="hero band" id="top"><div class="wrap">
+<div>
+<div class="kicker">IELTS · PTE · Spoken English · <span class="aw"><span data-k="area">Sector 70</span>, </span><span data-k="city">Mohali</span></div>
+<h1 data-k="name">SkyBridge IELTS Academy</h1>
+<p class="sub">Batches of 12, a speaking round every day and a full mock test every weekend, so you know your band before exam day.</p>
+<div class="cta"><a class="btn p" href="#demo" data-go="demo">Book a free demo class</a><a class="btn o" href="#demo" data-go="demo" data-mock>Free mock test</a></div>
+<div class="chips"><span>Academic and General</span><span>Computer lab for PTE</span><span>Online and classroom</span></div>
+</div>
+<div class="pic"><svg class="scene" viewBox="0 0 600 460" role="img" aria-label="Illustration of a globe, flight path and a boarding pass">
+<defs><radialGradient id="gl" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#1739a8"/></radialGradient></defs>
+<circle cx="330" cy="210" r="170" fill="#ffffff" opacity=".06"/>
+<circle cx="330" cy="210" r="140" fill="url(#gl)"/>
+<g fill="#7fe0b0" opacity=".85"><path d="M250 130c20-14 46-10 58 4 8 10-4 20-16 22-6 1-10 10-20 12-14 3-34-24-22-38z"/><path d="M330 160c18-6 40 4 44 20s-8 40-22 52c-10 8-20-2-22-16-2-12-16-20-14-30 1-14 6-22 14-26z"/><path d="M402 116c14 2 30 14 28 26-2 10-18 6-26 14-6 6-18 0-18-10 0-14 4-32 16-30z"/><path d="M240 230c10-2 22 8 22 20s-10 30-20 30-14-14-14-24 4-24 12-26z"/></g>
+<path d="M190 210a140 140 0 0 0 280 0" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2"/><ellipse cx="330" cy="210" rx="60" ry="140" fill="none" stroke="#fff" stroke-opacity=".15" stroke-width="2"/>
+<path d="M90 300 C170 60 470 20 560 120" fill="none" stroke="#ffd0c0" stroke-width="3" stroke-dasharray="10 10"/>
+<circle cx="90" cy="300" r="8" fill="#ff6a3d"/><circle cx="90" cy="300" r="16" fill="#ff6a3d" opacity=".3"/>
+<g class="fly"><g transform="translate(520 96) rotate(22)"><path d="M-30 0 L22 -4 Q34 0 22 4 Z" fill="#fff"/><path d="M-4 -2 L-20 -26 L-10 -26 L10 -2Z M-4 2 L-20 26 L-10 26 L10 2Z" fill="#e8eeff"/><path d="M-30 0 L-38 -12 L-32 -12 L-22 -1Z" fill="#ff6a3d"/></g></g>
+<g transform="translate(70 318) rotate(-4)">
+<rect width="330" height="120" rx="14" fill="#fff"/><rect width="96" height="120" rx="14" fill="#ff6a3d"/><rect x="82" width="14" height="120" fill="#ff6a3d"/>
+<path d="M96 8 V112" stroke="#e2e8f4" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="48" y="44" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="13" fill="#fff">TARGET</text><text x="48" y="80" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="30" fill="#fff">7.5</text><text x="48" y="100" text-anchor="middle" font-family="Outfit, sans-serif" font-size="11" fill="#fff">BAND</text>
+<text x="114" y="32" font-family="Outfit, sans-serif" font-weight="700" font-size="11" fill="#566175">BOARDING PASS</text>
+<text id="passFrom" x="114" y="68" font-family="Outfit, sans-serif" font-weight="800" font-size="26" fill="#101828" textLength="70" lengthAdjust="spacingAndGlyphs">MOHALI</text>
+<path d="M196 60 h26 m-8 -6 l8 6 -8 6" stroke="#1d4ed8" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<text x="230" y="68" font-family="Outfit, sans-serif" font-weight="800" font-size="26" fill="#101828" textLength="88" lengthAdjust="spacingAndGlyphs">ABROAD</text>
+<text x="114" y="98" font-family="Source Sans 3, sans-serif" font-size="12" fill="#566175">Batch: Evening · Seat 12</text>
+</g>
+</svg></div>
+</div></section>
+
+<style>
+.passes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:28px}
+.pass{display:grid;grid-template-columns:minmax(0,1fr) 112px;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 14px 30px -24px rgba(16,24,40,.6)}
+.pass .m{padding:18px;display:grid;gap:8px;align-content:start}
+.pass .s{background:var(--co);color:#fff;padding:16px 12px;display:grid;align-content:space-between;text-align:center;border-left:2px dashed rgba(255,255,255,.55);position:relative}
+.pass .s::before,.pass .s::after{content:"";position:absolute;left:-11px;width:20px;height:20px;border-radius:50%;background:var(--bg)}.pass .s::before{top:-10px}.pass .s::after{bottom:-10px}
+.pass .s b{font-family:Outfit,sans-serif;font-size:22px;white-space:nowrap}.pass .s span{font-size:12px;opacity:.85}
+.pass dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;margin:4px 0 0}
+.pass dt{font-size:12px;color:var(--mut);font-weight:700}.pass dd{margin:0;font-weight:700}
+.pass .lab{font-size:12px;font-weight:800;color:var(--cr)}
+.pass a{color:var(--co2);font-weight:700}
+</style>
+<section class="band" id="courses"><div class="wrap">
+<h2>Courses</h2>
+<p class="lead">Every course includes study material, practice tests on computer, and one-to-one speaking feedback.</p>
+<div class="passes" id="passList"></div>
+<p class="note" style="margin-top:14px">Sample fees and durations; your real courses go here.</p>
+</div></section>
+
+<style>
+#batches{background:var(--soft)}
+.bt{width:100%;border-collapse:collapse;margin-top:24px;background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.bt th,.bt td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+.bt th{background:var(--co2);color:#fff;font-family:Outfit,sans-serif}
+.bt td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.bt td.t{white-space:nowrap}
+.seat{display:inline-block;border-radius:999px;padding:2px 10px;font-weight:700;font-size:14px;background:#e7f7ee;color:#11633a}.seat.low{background:#fff1ea;color:#b33b14}
+@media(max-width:600px){.bt{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:8.5em;text-align:start!important}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8em;color:var(--mut);font-size:13px}.stack td:first-child{font-weight:700}}
+</style>
+<section class="band" id="batches"><div class="wrap">
+<h2>Batch timings</h2>
+<table class="bt stack"><thead><tr><th>Batch</th><th>Time</th><th>Days</th><th class="n">Seats left</th></tr></thead><tbody id="batchRows"></tbody></table>
+<p class="note" style="margin-top:12px">Sample timings and seats.</p>
+</div></section>
+
+<style>
+.demo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.demo form{background:var(--co);color:#fff;border-radius:22px;padding:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.seg{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,.14);border-radius:12px;padding:4px}
+.seg button{min-height:42px;border:0;border-radius:9px;background:transparent;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:var(--co)}
+.demo label{display:grid;gap:4px;font-size:13px;font-weight:700;color:#d4defc}
+.demo input,.demo select{font:inherit;font-size:16px;min-height:46px;border:0;border-radius:12px;padding:0 12px;background:#fff;color:#101828;width:100%}
+.demo .full{grid-column:1/-1}
+.demo .btn{grid-column:1/-1;background:#1f9d55;color:#fff}
+.demo ol{padding-left:20px;color:var(--mut)}
+@media(max-width:860px){.demo{grid-template-columns:1fr}}
+@media(max-width:420px){.demo form{grid-template-columns:1fr}}
+</style>
+<section class="band" id="demo"><div class="wrap demo">
+<div><h2>Try a class before you join</h2><p class="lead">Sit in on a real batch for free, or take a full timed mock test and get your band report the next day.</p><ol><li>Choose demo class or mock test</li><li>Pick your batch and date</li><li>Send on WhatsApp; the counsellor confirms your seat</li></ol></div>
+<form id="demoForm" onsubmit="return false">
+<div class="seg" role="group" aria-label="Booking type"><button type="button" id="tDemo" aria-pressed="true">Free demo class</button><button type="button" id="tMock" aria-pressed="false">Free mock test</button></div>
+<label>Your name<input id="sn" autocomplete="name"></label>
+<label>Phone<input id="sp" inputmode="tel" autocomplete="tel"></label>
+<label>Course<select id="sc"></select></label>
+<label>Preferred batch<select id="sb"></select></label>
+<label class="full">Date<input type="date" id="sd"></label>
+<a class="btn" id="demoBtn" href="#">Book on WhatsApp</a>
+</form>
+</div></section>
+
+<style>
+#calc{background:var(--soft)}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:24px;margin-top:26px;align-items:stretch}
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sk label{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:6px;font-weight:700}
+.sk select{font:inherit;font-size:18px;min-height:46px;border:1.5px solid var(--line);border-radius:10px;padding:0 10px;background:var(--bg);color:var(--ink)}
+.res{background:var(--co);color:#fff;border-radius:22px;padding:24px;display:grid;align-content:center;gap:6px;text-align:center}
+.res b{font-family:Outfit,sans-serif;font-size:clamp(64px,10vw,96px);line-height:1}
+.res span{color:#d4defc}
+@media(max-width:760px){.calc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="calc"><div class="wrap">
+<h2>IELTS band calculator</h2>
+<p class="lead">Enter your four section scores to see your overall band. IELTS averages the four and rounds to the nearest half band.</p>
+<div class="calc">
+<div class="sk" id="skills"></div>
+<div class="res" aria-live="polite"><span>Overall band</span><b id="overall">6.5</b><span id="avgTxt">Average 6.38</span></div>
+</div>
+</div></section>
+
+<style>
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:26px}
+.why div{border-radius:18px;padding:20px;background:var(--card);border:1px solid var(--line);display:grid;gap:8px;align-content:start}
+.why svg{width:30px;height:30px;stroke:var(--co2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.why p{margin:0;color:var(--mut);font-size:16px}
+.wall{margin-top:26px;border:2px dashed var(--line);border-radius:22px;padding:22px;display:grid;gap:10px}
+.wall .row{display:flex;gap:12px;overflow-x:auto}
+.wall .ph{flex:0 0 150px;height:110px;border-radius:14px;background:var(--soft);display:grid;place-items:center;color:var(--mut);font-weight:700;font-size:14px;text-align:center;padding:8px}
+</style>
+<section class="band" id="why"><div class="wrap">
+<h2>Why students choose us</h2>
+<div class="why" id="whyList"></div>
+<div class="wall"><b>Results wall</b><span class="note" style="font-size:15px">Your students' real band scores and photos appear here, added only with their consent.</span><div class="row"><div class="ph">Student photo + band score</div><div class="ph">Student photo + band score</div><div class="ph">Student photo + band score</div><div class="ph">Visa success story</div></div></div>
+</div></section>
+
+<style>
+#faq{background:var(--soft)}
+.faq{max-width:780px;margin-top:22px;display:grid;gap:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:700;padding:16px 0;min-height:44px}
+.faq p{margin:0 0 16px;color:var(--mut)}
+#contact{background:var(--co);color:#f3f6ff}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+.ct div{background:rgba(255,255,255,.1);border-radius:18px;padding:18px;display:grid;gap:6px}
+.ct span{color:#c7d4fb;font-size:14px}.ct b{font-size:18px}.ct a{color:#ffd0c0;font-weight:700}
+footer{background:#0b1d5c;color:#b9c6ef;padding:22px max(5vw,16px);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer a{color:#ffd0c0}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1f9d55;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)}
+</style>
+<section class="band" id="faq"><div class="wrap">
+<h2>Common questions</h2>
+<div class="faq" id="faqList"></div>
+</div></section>
+<section class="band" id="contact"><div class="wrap">
+<h2 style="color:#fff">Visit or call the counsellor</h2>
+<div class="ct">
+<div><span>Counsellor</span><b data-k="phone">+91 70151 73249</b><a data-tel href="tel:+917015173249">Call now</a></div>
+<div><span>WhatsApp</span><b data-k="phone">+91 70151 73249</b><a data-wa href="https://wa.me/917015173249">Chat on WhatsApp</a></div>
+<div><span>Centre</span><b><span class="aw"><span data-k="area">Sector 70</span>, </span><span data-k="city">Mohali</span></b><a id="mapsBtn" href="https://www.google.com/maps/search/?api=1&query=Mohali">Open in Google Maps</a></div>
+</div>
+</div></section>
+<footer><span>© <span id="yr"></span> <span data-k="name">SkyBridge IELTS Academy</span></span><span>Website by <a href="https://raicorp.in">RaiCorp</a> · sample</span></footer>
+<a class="fab" data-wa href="https://wa.me/917015173249" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+{
+const D = {name:'SkyBridge IELTS Academy', city:'Mohali', area:'Sector 70', wa:'917015173249', phone:'+91 70151 73249', custom:false};
+const ids = ['top','courses','batches','demo','calc','why','faq','contact'];
+const clean = s => s.replace(/[-_+]+/g,' ').replace(/\s+/g,' ').trim().slice(0,52);
+const h = decodeURIComponent(location.hash.slice(1));
+if (h && !ids.includes(h)) { const [n,c] = h.split('--'); if (n) { D.name = clean(n); D.custom = true; } if (c) D.city = clean(c); }
+const q = new URLSearchParams(location.search);
+if (q.get('n')) { D.name = clean(q.get('n')); D.custom = true; }
+if (q.get('c')) D.city = clean(q.get('c'));
+if (q.get('a')) D.area = clean(q.get('a'));
+const p = (q.get('p')||'').replace(/\D/g,'');
+if (p.length >= 10) { D.wa = p.length === 10 ? '91'+p : p; D.phone = '+' + D.wa.slice(0,2) + ' ' + D.wa.slice(2,7) + ' ' + D.wa.slice(7); }
+if ((h && h.includes('--') && !ids.includes(h) || q.get('c')) && !q.get('a')) { D.area = ''; document.querySelectorAll('.aw').forEach(e => e.hidden = true); }
+document.querySelectorAll('[data-k]').forEach(el => { el.textContent = D[el.dataset.k]; });
+document.querySelectorAll('[data-tel]').forEach(a => a.href = 'tel:+' + D.wa);
+document.querySelectorAll('[data-wa]').forEach(a => a.href = 'https://wa.me/' + D.wa + '?text=' + encodeURIComponent('Hello ' + D.name + ', I want to know about your courses.'));
+document.getElementById('passFrom').textContent = D.city.toUpperCase().slice(0,10);
+document.getElementById('mapsBtn').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(D.name + ' ' + D.city);
+document.title = D.name;
+document.getElementById('yr').textContent = new Date().getFullYear();
+if (D.custom) { const s = document.getElementById('stripText'); s.textContent = 'Sample website made for ' + D.name + ' by '; const b = document.createElement('b'); b.textContent = 'RaiCorp'; s.append(b, '. Demo buttons reach RaiCorp; your number goes here.'); }
+
+const money = n => '₹' + n.toLocaleString('en-IN');
+const C = [
+ {n:'IELTS Academic / General', d:'6 weeks', m:'Classroom or online', f:9500, t:'Full course', x:'All four modules, 6 full mock tests, writing checked within 24 hours'},
+ {n:'PTE Academic', d:'4 weeks', m:'Classroom + lab', f:8500, t:'Computer based', x:'Daily practice on the PTE-style computer lab with AI scoring sheets'},
+ {n:'IELTS Crash Course', d:'2 weeks', m:'Classroom', f:4500, t:'Exam soon', x:'For students with a test date within a month: strategy and 4 mock tests'},
+ {n:'Spoken English', d:'8 weeks', m:'Classroom', f:5500, t:'Confidence', x:'Daily speaking, grammar basics, interview and presentation practice'}
+];
+document.getElementById('passList').innerHTML = C.map((c,i) => `<article class="pass"><div class="m"><span class="lab">${c.t}</span><h3>${c.n}</h3><p style="margin:0;color:var(--mut);font-size:15.5px">${c.x}</p><dl><div><dt>Duration</dt><dd>${c.d}</dd></div><div><dt>Mode</dt><dd>${c.m}</dd></div></dl><a href="#demo" data-pick="${i}">Book a free demo</a></div><div class="s"><span>Fee</span><b>${money(c.f)}</b><span>incl. material</span></div></article>`).join('');
+
+const B = [['Early morning','7:00 – 9:00 am','Mon–Fri',4],['Morning','9:30 – 11:30 am','Mon–Fri',9],['Afternoon','2:00 – 4:00 pm','Mon–Fri',7],['Evening','6:00 – 8:00 pm','Mon–Fri',2],['Weekend','10:00 am – 1:00 pm','Sat–Sun',6]];
+document.getElementById('batchRows').innerHTML = B.map(b => `<tr><td>${b[0]}</td><td class="t">${b[1]}</td><td>${b[2]}</td><td class="n"><span class="seat${b[3]<=3?' low':''}">${b[3]} left</span></td></tr>`).join('');
+const bh = [...document.querySelectorAll('.bt thead th')].map(th => th.textContent);
+document.querySelectorAll('.bt tbody tr').forEach(tr => [...tr.cells].forEach((td,i) => td.dataset.l = bh[i]));
+
+const sc = document.getElementById('sc'), sb = document.getElementById('sb');
+sc.innerHTML = C.map((c,i) => `<option value="${i}">${c.n}</option>`).join('');
+sb.innerHTML = B.map(b => `<option>${b[0]} (${b[1]})</option>`).join('');
+
+const scores = []; for (let s = 9; s >= 0; s -= 0.5) scores.push(s);
+const SK = [['Listening',7],['Reading',6.5],['Writing',6],['Speaking',6]];
+document.getElementById('skills').innerHTML = SK.map(([k,v]) => `<label>${k}<select data-skill>${scores.map(s => `<option value="${s}"${s===v?' selected':''}>${s.toFixed(1)}</option>`).join('')}</select></label>`).join('');
+const calc = () => {
+  const v = [...document.querySelectorAll('[data-skill]')].map(s => +s.value);
+  const avg = v.reduce((a,b) => a+b, 0) / v.length;
+  document.getElementById('overall').textContent = (Math.round(avg*2)/2).toFixed(1);
+  document.getElementById('avgTxt').textContent = 'Average ' + (Math.round(avg*1000)/1000);
+};
+document.getElementById('skills').addEventListener('input', calc); calc();
+
+const why = [['Batches of 12','Every student speaks in every class, not just the toppers.','<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M15 14c3 0 6 2 6 5"/>'],['Weekly full mock test','Timed like the real exam, with a band report the next day.','<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>'],['Writing checked in 24 hours','Task 1 and Task 2 marked against the band descriptors.','<path d="M4 20l4-1 11-11-3-3L5 16z"/>'],['PTE computer lab','Practise on the same screen layout and timing as the test.','<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>'],['Flexible batches','Five batches a day, plus weekends for working students.','<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'],['Exam booking help','We help you book the test date and centre that suits you.','<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>']];
+document.getElementById('whyList').innerHTML = why.map(([t,d,s]) => `<div><svg viewBox="0 0 24 24" aria-hidden="true">${s}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const FAQ = [['IELTS or PTE, which one should I take?','Both are accepted for most study and work visas, but check your university or visa rules. PTE is fully computer-based with faster results; IELTS has a face-to-face speaking test. The counsellor will suggest one in the demo class.'],['Is study material included in the fee?','Yes. Books, practice sheets and lab access are included in every course fee.'],['Can I join online?','Yes, IELTS and Spoken English run live online batches with the same mock tests and writing checks.'],['How much is the mock test?','The first full mock test is free. After that, mock tests are included for enrolled students.'],['Do you guarantee a band score?','No one can honestly guarantee a score. We track your mock results every week so you know exactly where you stand.']];
+document.getElementById('faqList').innerHTML = FAQ.map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+let mode = 'demo class';
+const pad = n => String(n).padStart(2,'0');
+const ymd = d => d.getFullYear() + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate());
+const sd = document.getElementById('sd'); const t = new Date(); sd.min = ymd(t); sd.value = ymd(new Date(t.getFullYear(), t.getMonth(), t.getDate()+1));
+const val = id => document.getElementById(id).value.trim();
+const upd = () => {
+  const [y,m,d] = (val('sd') || ymd(t)).split('-').map(Number);
+  const lines = [`Hello ${D.name}, I want to book a free ${mode}.`, `Name: ${val('sn') || '-'}`, `Phone: ${val('sp') || '-'}`, `Course: ${C[+sc.value].n}`, `Batch: ${sb.value}`, 'Date: ' + new Date(y,m-1,d).toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'})];
+  document.getElementById('demoBtn').href = 'https://wa.me/' + D.wa + '?text=' + encodeURIComponent(lines.join('\n'));
+  document.getElementById('demoBtn').textContent = mode === 'demo class' ? 'Book demo class on WhatsApp' : 'Book mock test on WhatsApp';
+};
+const setMode = m => { mode = m; document.getElementById('tDemo').setAttribute('aria-pressed', m === 'demo class'); document.getElementById('tMock').setAttribute('aria-pressed', m === 'mock test'); upd(); };
+document.getElementById('tDemo').onclick = () => setMode('demo class');
+document.getElementById('tMock').onclick = () => setMode('mock test');
+document.getElementById('demoForm').addEventListener('input', upd); upd();
+document.querySelector('[data-mock]').addEventListener('click', () => setMode('mock test'));
+document.getElementById('passList').addEventListener('click', e => { const a = e.target.closest('[data-pick]'); if (!a) return; e.preventDefault(); sc.value = a.dataset.pick; setMode('demo class'); document.getElementById('demo').scrollIntoView({behavior:'smooth'}); });
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); document.getElementById(a.dataset.go).scrollIntoView({behavior:'smooth'}); }));
+}
+</script>
+</body>
+</html>

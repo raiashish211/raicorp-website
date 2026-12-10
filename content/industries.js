@@ -38,6 +38,11 @@ CONTENT.industries = {
     "market": "india"
   },
   {
+    "id": "hotels",
+    "name": "Hotels, guest houses & homestays",
+    "market": "india"
+  },
+  {
     "id": "pg-hostels",
     "name": "PG, hostels & co-living",
     "market": "india"

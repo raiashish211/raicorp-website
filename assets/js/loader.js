@@ -9,7 +9,7 @@
   ];
   var SECTIONS = [
     "header", "footer", "page-head", "hero", "trust", "services", "journey",
-    "showcase", "process", "why", "pricing", "industries", "work", "project",
+    "showcase", "process", "why", "founder", "pricing", "industries", "work", "project",
     "service-detail", "hire", "about", "testimonials", "faq", "cta", "contact"
   ];
   var files = []
@@ -17,7 +17,7 @@
     .concat(["assets/brand/brand.js", "assets/js/core.js"])
     .concat(SECTIONS.map(function (n) { return "assets/js/sections/" + n + ".js"; }))
     .concat(["assets/js/boot.js"]);
-  var v = "?v=6"; // cache-busting: content update ke baad number badha do (v=2, v=3...)
+  var v = "?v=7"; // cache-busting: content update ke baad number badha do (v=2, v=3...)
   files.forEach(function (src) {
     var s = document.createElement("script");
     s.src = src + v;

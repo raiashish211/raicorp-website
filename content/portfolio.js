@@ -18,6 +18,184 @@ CONTENT.portfolio = {
   items: [
   {
     "type": "website",
+    "id": "aranya-residency",
+    "category": "hotels",
+    "title": "Aranya Residency",
+    "location": "Zirakpur",
+    "status": "concept",
+    "theme": "#123C3A",
+    "accent": "#EAA23A",
+    "heroText": "Clean AC rooms near the airport",
+    "nav": [
+      "Rooms",
+      "Amenities",
+      "Packages",
+      "Location"
+    ],
+    "cta": "Check availability",
+    "summary": "A hotel website where guests pick dates, guests and room, see the estimate and send a booking request on WhatsApp.",
+    "idealFor": "Hotels, guest houses and homestays that want direct bookings instead of paying OTA commission.",
+    "pages": [
+      "Home with availability request",
+      "Rooms and tariffs",
+      "Amenities",
+      "Stay packages",
+      "Gallery",
+      "Location and FAQ"
+    ],
+    "features": [
+      "Date, guests and room picker with price estimate",
+      "Booking request straight to WhatsApp",
+      "Packages for transit, family and corporate stays",
+      "Google Maps and reviews links"
+    ],
+    "tech": [
+      "HTML/CSS/JS",
+      "WhatsApp enquiries",
+      "Mobile-first",
+      "Fast static hosting"
+    ],
+    "software": "Room availability calendar, booking register and GST invoices.",
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/img/work/aranya-residency/1-home.jpg",
+        "label": "Home page"
+      },
+      {
+        "type": "image",
+        "src": "assets/img/work/aranya-residency/2-rooms.jpg",
+        "label": "Rooms and tariffs"
+      },
+      {
+        "type": "image",
+        "src": "assets/img/work/aranya-residency/9-mobile.jpg",
+        "label": "On mobile"
+      }
+    ],
+    "live": "samples/hotel/"
+  },
+  {
+    "type": "website",
+    "id": "kesar-valley-school",
+    "category": "schools",
+    "title": "Kesar Valley Public School",
+    "location": "Kharar",
+    "status": "concept",
+    "theme": "#7D1D35",
+    "accent": "#F5C244",
+    "heroText": "Admissions open, Nursery to Class VIII",
+    "nav": [
+      "Classes",
+      "Admissions",
+      "Fees",
+      "Notices"
+    ],
+    "cta": "Admission enquiry",
+    "summary": "A school website that answers parents' questions on admission, fees and facilities, and collects enquiries on WhatsApp.",
+    "idealFor": "Schools and play schools that get admission calls every season.",
+    "pages": [
+      "Home with admissions notice",
+      "Classes offered",
+      "Admission steps and documents",
+      "Fee structure",
+      "Facilities",
+      "Notices and events",
+      "Admission enquiry"
+    ],
+    "features": [
+      "Scrolling notice bar",
+      "Fee structure table that works on phones",
+      "Notice board for events and PTMs",
+      "Admission enquiry form to WhatsApp"
+    ],
+    "tech": [
+      "HTML/CSS/JS",
+      "WhatsApp enquiries",
+      "Mobile-first",
+      "Fast static hosting"
+    ],
+    "software": "Admission register, fee collection and parent notices on WhatsApp.",
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/img/work/kesar-valley-school/1-home.jpg",
+        "label": "Home page"
+      },
+      {
+        "type": "image",
+        "src": "assets/img/work/kesar-valley-school/2-fees.jpg",
+        "label": "Fee structure"
+      },
+      {
+        "type": "image",
+        "src": "assets/img/work/kesar-valley-school/9-mobile.jpg",
+        "label": "On mobile"
+      }
+    ],
+    "live": "samples/school/"
+  },
+  {
+    "type": "website",
+    "id": "skybridge-ielts",
+    "category": "immigration-ielts",
+    "title": "SkyBridge IELTS Academy",
+    "location": "Mohali",
+    "status": "concept",
+    "theme": "#1D4ED8",
+    "accent": "#FF6A3D",
+    "heroText": "IELTS, PTE and spoken English",
+    "nav": [
+      "Courses",
+      "Batches",
+      "Band calculator",
+      "Contact"
+    ],
+    "cta": "Book free demo",
+    "summary": "An IELTS and PTE institute website with course fees, batch timings, free demo and mock test booking, and a band calculator.",
+    "idealFor": "IELTS, PTE, spoken English, computer and coaching institutes.",
+    "pages": [
+      "Home",
+      "Courses and fees",
+      "Batch timings",
+      "Free demo / mock test booking",
+      "IELTS band calculator",
+      "Why us and FAQ"
+    ],
+    "features": [
+      "Courses shown as boarding passes with fees",
+      "Free demo class or mock test booking to WhatsApp",
+      "IELTS overall band calculator",
+      "Results wall for students' real scores"
+    ],
+    "tech": [
+      "HTML/CSS/JS",
+      "WhatsApp enquiries",
+      "Mobile-first",
+      "Fast static hosting"
+    ],
+    "software": "Student register, batch attendance, fee tracking and mock test scores.",
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/img/work/skybridge-ielts/1-home.jpg",
+        "label": "Home page"
+      },
+      {
+        "type": "image",
+        "src": "assets/img/work/skybridge-ielts/2-courses.jpg",
+        "label": "Courses and fees"
+      },
+      {
+        "type": "image",
+        "src": "assets/img/work/skybridge-ielts/9-mobile.jpg",
+        "label": "On mobile"
+      }
+    ],
+    "live": "samples/ielts/"
+  },
+  {
+    "type": "website",
     "id": "clinic-kit",
     "category": "clinics",
     "title": "Clinic Kit — Pearl Smile Dental",

@@ -10,7 +10,7 @@ CONTENT.pricing = {
   heading: "Clear starting prices",
   intro: "Every business is different, so these are starting points. You get a fixed quote after a free 20-minute call — no surprises later.",
   notes: {
-    IN: "Taxes extra where applicable. 50% advance after you approve the sample, 50% at launch. Domain is registered in your name.",
+    IN: "Every website includes 6 months of free maintenance. Taxes extra where applicable. 50% advance after you approve the sample, 50% at launch. Domain is registered in your name.",
     default: "Prices in your local currency, excluding local taxes. 50% to start, 50% at launch. Billing via bank transfer, Stripe or PayPal."
   },
   tabs: [
@@ -18,28 +18,28 @@ CONTENT.pricing = {
       id: "websites", label: "Websites & stores",
       plans: [
         {
-          name: "Launch", for: "Get your business online this week",
+          name: "Basic", for: "Get your business online this week",
           price: { IN: 4999, INTL: 149, UK: 129, GCC: 549, CA: 199, AU: 229 },
-          features: ["One-page website", "Mobile-first design", "WhatsApp & call buttons", "Google Maps location", "Free sample before you pay", "Live in 2–3 days"],
-          cta: "Start with Launch"
+          features: ["One-page website", "Domain (1st year), hosting & SSL", "WhatsApp & call buttons, Google Map", "Enquiry form to WhatsApp", "1 business email address", "Live in 2–3 days"],
+          cta: "Start with Basic"
         },
         {
-          name: "Business", for: "Small businesses that want enquiries", highlight: true,
-          price: { IN: 7999, INTL: 249, UK: 199, GCC: 899, CA: 329, AU: 379 },
-          features: ["Up to 5 pages", "Services & price list", "Photo gallery", "Enquiry form to WhatsApp/email", "Google Business Profile setup", "Basic SEO setup"],
-          cta: "Choose Business"
+          name: "Advanced", for: "Small businesses that want enquiries", highlight: true,
+          price: { IN: 8999, INTL: 249, UK: 199, GCC: 899, CA: 329, AU: 379 },
+          features: ["Up to 6 sections or pages", "Gallery, FAQ & reviews section", "Enquiries tracked in Google Sheet", "Google Business Profile setup", "2 business email addresses", "Live in 4–6 days"],
+          cta: "Choose Advanced"
         },
         {
-          name: "Growth", for: "Businesses that want leads from Google",
-          price: { IN: 11999, INTL: 399, UK: 329, GCC: 1450, CA: 529, AU: 599 },
-          features: ["Up to 10 pages", "Location pages for local SEO", "Reviews & offers sections", "Speed & analytics setup", "Blog or updates section", "1 month free changes"],
-          cta: "Choose Growth"
+          name: "Pro", for: "A full site with a feature built for your business",
+          price: { IN: 14999, INTL: 399, UK: 329, GCC: 1450, CA: 529, AU: 599 },
+          features: ["Full website, 10+ sections", "Booking, estimator, catalog or listings", "Enquiries tracked in Google Sheet", "Google Business Profile setup", "3 business email addresses", "Live in 7–10 days"],
+          cta: "Choose Pro"
         },
         {
-          name: "Store", for: "Sell products or take orders online",
-          price: { IN: 39999, INTL: 1200, UK: 1000, GCC: 4400, CA: 1600, AU: 1800 },
-          features: ["Product catalog & cart", "Payment gateway", "Order tracking", "Coupons and offers", "WhatsApp order updates", "Admin panel & sales reports"],
-          cta: "Build my store"
+          name: "Custom portal / store", for: "Logins, dashboards, orders or payments",
+          price: { IN: "From ₹39,999", INTL: "From $1,200", UK: "From £1,000", GCC: "From AED 4,400", CA: "From C$1,600", AU: "From A$1,800" },
+          features: ["Customer or staff login", "Product catalog & cart, or booking portal", "Payment gateway", "Admin panel & reports", "WhatsApp order or booking updates", "Coupons and offers"],
+          cta: "Plan my portal"
         }
       ]
     },
@@ -48,7 +48,7 @@ CONTENT.pricing = {
       plans: [
         {
           name: "CRM / Business system", for: "Replace registers and spreadsheets",
-          price: { IN: 79999, INTL: 2500, UK: 2100, GCC: 9000, CA: 3300, AU: 3800 },
+          price: { IN: "From ₹79,999", INTL: "From $2,500", UK: "From £2,100", GCC: "From AED 9,000", CA: "From C$3,300", AU: "From A$3,800" },
           features: ["Leads, customers & follow-ups", "Quotes & GST invoices", "Staff roles & permissions", "Reports & exports", "WhatsApp / SMS integration", "Mobile-friendly dashboard"],
           cta: "Plan my CRM"
         },
